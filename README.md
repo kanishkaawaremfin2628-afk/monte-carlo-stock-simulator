@@ -4,7 +4,7 @@
 
 A Python project that models 1,000 possible 1-year forward price paths for Apple (`AAPL`) using Geometric Brownian Motion (GBM) and 2 years of historical market data.
 
-![Monte Carlo Simulation Chart](monte_carlo_linkedin.png)
+![Monte Carlo Simulation Chart](monte_carlo_simulation_chart.png)
 
 ## Methodology
 - **Data Source:** 2 years of daily closing prices pulled via `yfinance`.
